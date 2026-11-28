@@ -190,8 +190,8 @@ Artifacts present in the raw signal are various constant or periodic parasitic s
     Its variance is:
     $$
     \begin{aligned}
-    \mathrm{Var}[\bar{x}(t)] &= E\left[\left(\bar{x}(t) - E[\bar{x}(t)]\right)^2\right] \\
-    &= \frac{1}{N^2} E\left[\left(\sum_{k=1}^{N} n(t,k)\right)^2\right] = \frac{1}{N^2} \sum_{k=1}^{N} E\left[n(t,k)^2\right] = \frac{\sigma^2}{N}
+    \mathrm{Var}[\bar{x}(t)] &= E[(\bar{x}(t) - E[\bar{x}(t)])^2] \\
+    &= \frac{1}{N^2} E[(\sum_{k=1}^{N} n(t,k))^2] = \frac{1}{N^2} \sum_{k=1}^{N} E[n(t,k)^2] = \frac{\sigma^2}{N}
     \end{aligned}
     $$
     For this reason, the noise amplitude averaged over $N$ trials is $1/\sqrt{N}$ times that of a single trial.
@@ -253,7 +253,7 @@ At each $k$-th step, compute the residual matrix:
 $$\hat{X}_k = X - \sum_{s=1}^{k-1} X w_s w_s^T$$
 
 And find the $k$-th component in the form:
-$$w_k = \arg\max_{\|w\| = 1} \left\{ \| \hat{X}_k w \|^2 \right\}$$
+$$w_k = \arg\max_{\|w\| = 1} \{ \| \hat{X}_k w \|^2 \}$$
 
 The vectors $w \in W$ are called principal components. The transformed observation matrix can be expressed through the principal component matrix and the original observation matrix:
 
@@ -274,7 +274,7 @@ The Common Spatial Patterns method ([30], [31]) is a method for analyzing multic
 
 Let $X_1, X_2$ be the observation matrices for 2 classes. Let us find the filter matrix (common spatial patterns with $m$ components):
 
-$$W^* = \arg\max_{w} \frac{\|X_1 w\|^2}{\|X_2 w\|^2}$$
+$$W^{*} = \arg\max_{w} \frac{\|X_1 w\|^2}{\|X_2 w\|^2}$$
 
 If we write the covariance matrices for observations of two classes as $\Sigma_i = X_i X_i^T, \; i \in \{1, 2\}$, the problem of finding the components $w_i$ of the matrix $W$ can be written as an optimization problem:
 
@@ -307,7 +307,7 @@ $$P(n) = \{ P \in S(n), \; P > 0 \}$$
 
 the set of all $n \times n$ symmetric positive definite (SPD) matrices. The Riemannian distance between two SPD matrices $P_1$ and $P_2$ in $P(n)$:
 
-$$\delta_R(P_1, P_2) = \| \mathrm{Log}(P_1^{-1} P_2) \|_F = \left[ \sum_{i=1}^{n} \log^2 \lambda_i \right]^{\frac{1}{2}}$$
+$$\delta_R(P_1, P_2) = \| \mathrm{Log}(P_1^{-1} P_2) \|_F = [ \sum_{i=1}^{n} \log^2 \lambda_i ]^{\frac{1}{2}}$$
 
 where $\lambda_i$ are the real strictly positive eigenvalues of $P_1^{-1} P_2$ and $\|\cdot\|_F$ is the Frobenius norm of the matrix. The operator $\mathrm{Log}(\cdot)$ is the matrix logarithm. Given that SPD matrices are diagonalizable and invertible, $\mathrm{Log}(P)$ can be computed by diagonalizing $P$: $\mathrm{Log}(P) = V \log(D) V^{-1}$ with $\log(D)$ the logarithm of each element of $D$, where $D$ and $V$ are the diagonal matrix of eigenvalues and the matrix of eigenvectors of $P$, respectively. The geometric mean in the Riemannian sense, i.e., associated with the metric defined in the equation above, of given SPD matrices $P_1, \dots, P_m$ is defined as:
 
@@ -315,14 +315,14 @@ $$G(P_1, \dots, P_m) = \arg\min_{P \in P(n)} \sum_{i=1}^{m} \delta_k^2(P, P_i)$$
 
 The shortest path between two points in the Riemannian space of SPD matrices in the domain of definition $\gamma(t), \; t \in [0, 1]$:
 
-$$\gamma(t) = P_1^{1/2} \left( P_1^{-1/2} P_2 P_1^{-1/2} \right)^t P_1^{1/2}$$
+$$\gamma(t) = P_1^{1/2} ( P_1^{-1/2} P_2 P_1^{-1/2} )^t P_1^{1/2}$$
 
 Just like the matrix logarithm, the power of an SPD matrix can be computed using diagonalization: $P^t = V D^t V^{-1}$.
 
 In the full Riemannian space, given a point $P \in P(n)$, for each point $P_i \in P(n)$ one can define a tangent vector $S_i \in S(n)$ such that $S_i = \dot{\gamma}(0)$, with $\gamma(t)$ the geodesic between $P$ and $P_i$. The Riemannian mapping operator $\mathrm{Log}_P : P(n) \to S(n)$ achieves the mapping $\mathrm{Log}_P(P_i) = S_i$. $T_P$, the tangent space at point $P$, is the space defined by the whole set of tangent vectors $S_i$, here $S(n)$. In this tangent space, the metric is flat and allows the use of arithmetic mean and other classical tools. The Riemannian mapping operator $\mathrm{Exp}_P(S_i) = P_i$ allows returning to the original space of SPD matrices $P(n)$ in a one-to-one mapping. Both operators play a crucial role in manipulating SPD matrices, as we shall see. Using the affine-invariant metric, we have the expressions:
 
-$$\mathrm{Exp}_P(S_i) = P^{1/2} \mathrm{Exp}\left( P^{-1/2} S_i P^{-1/2} \right) P^{1/2}$$
-$$\mathrm{Log}_P(P_i) = P^{1/2} \mathrm{Log}\left( P^{-1/2} P_i P^{-1/2} \right) P^{1/2}$$
+$$\mathrm{Exp}_P(S_i) = P^{1/2} \mathrm{Exp}( P^{-1/2} S_i P^{-1/2} ) P^{1/2}$$
+$$\mathrm{Log}_P(P_i) = P^{1/2} \mathrm{Log}( P^{-1/2} P_i P^{-1/2} ) P^{1/2}$$
 
 <img style="height:200px; float:right" src="./img/10.png"/>
 
@@ -338,15 +338,15 @@ As a rule, the number $K$ of selected components is small. It has been computed 
 Linear Discriminant Analysis (LDA) and the related Fisher's linear discriminant are methods used in statistics and machine learning to find linear combinations of features that best separate two or more classes of objects or events. The resulting combination can be used as a linear classifier or to reduce the dimensionality of the feature space before subsequent classification.
 
 Under the hypothesis that the covariance matrices are equal to each other, the classification algorithm takes the form:
-$$a(x) = \arg\max_{y \in Y} \left( \ln(\lambda_y P_y) - \frac{1}{2} \mu_y^T \Sigma^{-1} \mu_y + x^T \Sigma^{-1} \mu_y \right)$$
+$$a(x) = \arg\max_{y \in Y} ( \ln(\lambda_y P_y) - \frac{1}{2} \mu_y^T \Sigma^{-1} \mu_y + x^T \Sigma^{-1} \mu_y )$$
 
 or
-$$a(x) = \arg\max_{y \in Y} \left( \beta_y + x^T \alpha_y \right)$$
+$$a(x) = \arg\max_{y \in Y} ( \beta_y + x^T \alpha_y )$$
 
 The main advantage of the algorithm over the quadratic discriminant is the reduction of the effect of ill-conditioning of the covariance matrix with insufficient data.
 
 For small $l_y$, the estimate
-$$\Sigma_y = \frac{1}{l_y} \sum_{\substack{i=1 \\ y_i = y}}^{l} (x_i - \mu_y)(x_i - \mu_y)^T$$
+$$\Sigma_y = \frac{1}{l_y} \sum_{i=1,\ y_i = y}^{l} (x_i - \mu_y)(x_i - \mu_y)^T$$
 
 will give a poor result, so even in tasks where it is known that classes have different shapes, it is sometimes beneficial to use the heuristic of Fisher's discriminant and consider the covariance matrices of all classes to be the same. This allows computing some "average" covariance matrix using the entire sample:
 
@@ -373,7 +373,7 @@ Let for each class $y \in Y$ the a priori probability $P_y$ that an object of cl
 
 The average risk is defined as the mathematical expectation of the error:
 
-$$R(a) = \sum_{y \in Y} \sum_{s \in Y} \lambda_y P_y \mathsf{P}_{(x,y)} \bigl\{ a(x) = s \mid y \bigr\}$$
+$$R(a) = \sum_{y \in Y} \sum_{s \in Y} \lambda_y P_y \mathsf{P}_{(x,y)} \{ a(x) = s \mid y \}$$
 
 where $\lambda_y$ is the cost of error or penalty for assigning an object of class $y$ to some other class.
 
@@ -402,7 +402,7 @@ For an arbitrary object $u$, arrange the training sample objects $x_i$ in ascend
 $$\rho(u, x_{1;u}) \leq \rho(u, x_{2;u}) \leq \cdots \leq \rho(u, x_{m;u})$$
 where $x_{i;u}$ denotes the training sample object that is the $i$-th neighbor of object $u$. Let us introduce a similar notation for the response of the $i$-th neighbor: $y_{i;u}$. Thus, an arbitrary object $u$ generates its own reordering of the sample. In its most general form, the nearest neighbor algorithm is:
 
-$$a(u) = \arg\max_{y \in Y} \sum_{i=1}^{m} \bigl[ y_{i;u} = y \bigr] w(i, u)$$
+$$a(u) = \arg\max_{y \in Y} \sum_{i=1}^{m} [ y_{i;u} = y ] w(i, u)$$
 
 where $w(i, u)$ is a given weight function that estimates the importance of the $i$-th neighbor for classifying object $u$. Naturally, this function is non-negative and non-increasing in $i$.
 
@@ -410,16 +410,16 @@ By setting the weight function differently, one can obtain different variants of
 - $w(i, u) = [i = 1]$ &mdash; the simplest nearest neighbor method;
 - $w(i, u) = [i \leq k]$ &mdash; the k-nearest neighbors method;
 - $w(i, u) = [i \leq k] q^i$ &mdash; the k exponentially weighted nearest neighbors method, where $q < 1$;
-- $w(i, u) = K\left(\dfrac{\rho(u, x_{i;u})}{h}\right)$ &mdash; the Parzen window method with fixed width $h$;
-- $w(i, u) = K\left(\dfrac{\rho(u, x_{i;u})}{\rho(u, x_{k+1;u})}\right)$ &mdash; the variable-width Parzen window method;
-- $w(i, u) = K\left(\dfrac{\rho(u, x_{i;u})}{h(x_{i;u})}\right)$ &mdash; the potential functions method, in which the window width $h(x_i)$ depends not on the object being classified but on the training object $x_i$.
+- $w(i, u) = K(\dfrac{\rho(u, x_{i;u})}{h})$ &mdash; the Parzen window method with fixed width $h$;
+- $w(i, u) = K(\dfrac{\rho(u, x_{i;u})}{\rho(u, x_{k+1;u})})$ &mdash; the variable-width Parzen window method;
+- $w(i, u) = K(\dfrac{\rho(u, x_{i;u})}{h(x_{i;u})})$ &mdash; the potential functions method, in which the window width $h(x_i)$ depends not on the object being classified but on the training object $x_i$.
 Here $K(r)$ is a given non-negative monotonically non-increasing function on $[0, +\infty]$, the smoothing kernel.
 
 #### 3.5.4 Decision Tree Method
 
 Decision trees reproduce logical schemes that allow obtaining a final decision on the classification of an object through answers to a hierarchically organized system of questions. Moreover, the question asked at a subsequent hierarchical level depends on the answer received at the previous level.
 
-Suppose a binary tree $T$ is used to recognize objects described by a set of features $X_1, \dots, X_n$. Each node $\nu$ of tree $T$ is associated with a predicate concerning the value of one of the features. A continuous feature $X_j$ corresponds to a predicate of the form $X_j \geq \delta_j^\nu$, where $\delta_j^\nu$ is some threshold parameter. A categorical feature $X_{j'}$ taking values from the set $M_{j'} = \{ a^{j'}_{1}, \dots, a^{j'}_{r'(j')} \}$ is associated with a predicate of the form $X_{j'} \in M_{j'}^{\nu 1}$, where $M_{j'}^{\nu 1}$ is an element of the dichotomous partition $\{ M_{j'}^{\nu 1}, M_{j'}^{\nu 2} \}$ of the set $M_{j'}$. The choice of one of the two edges leaving node $\nu$ is made depending on the value of the predicate. The recognition process ends when a terminal node (leaf) is reached. The object is assigned to a class according to the label assigned to this leaf.
+Suppose a binary tree $T$ is used to recognize objects described by a set of features $X_1, \dots, X_n$. Each node $\nu$ of tree $T$ is associated with a predicate concerning the value of one of the features. A continuous feature $X_j$ corresponds to a predicate of the form $X_j \geq \delta_j^{\nu}$, where $\delta_j^{\nu}$ is some threshold parameter. A categorical feature $X_{j'}$ taking values from the set $M_{j'} = \{ a^{j'}_{1}, \dots, a^{j'}_{r'(j')} \}$ is associated with a predicate of the form $X_{j'} \in M_{j'}^{\nu 1}$, where $M_{j'}^{\nu 1}$ is an element of the dichotomous partition $\{ M_{j'}^{\nu 1}, M_{j'}^{\nu 2} \}$ of the set $M_{j'}$. The choice of one of the two edges leaving node $\nu$ is made depending on the value of the predicate. The recognition process ends when a terminal node (leaf) is reached. The object is assigned to a class according to the label assigned to this leaf.
 
 - Training the classifier
 
@@ -438,13 +438,13 @@ where $P_i$ is the proportion of objects of class $K_i$ in the sample $\hat{S}$.
 
 The indices reach their minimum value when all objects in the training sample belong to one class.
 
-Suppose the training method uses the heterogeneity index $\gamma_*$. To assess the effectiveness of splitting the training sample $\hat{S}_t$ into disjoint subsamples $\hat{S}^l_t$ and $\hat{S}^r_t$, the reduction of the average heterogeneity index in $\hat{S}^l_t$ and $\hat{S}^r_t$ relative to $\hat{S}_t$ is used. This reduction is computed by the formula:
+Suppose the training method uses the heterogeneity index $\gamma_{*}$. To assess the effectiveness of splitting the training sample $\hat{S}_t$ into disjoint subsamples $\hat{S}^l_t$ and $\hat{S}^r_t$, the reduction of the average heterogeneity index in $\hat{S}^l_t$ and $\hat{S}^r_t$ relative to $\hat{S}_t$ is used. This reduction is computed by the formula:
 
-$$\delta(\gamma_*, \hat{S}_t) = \gamma_*(\hat{S}_t) - P_l \gamma_*(\hat{S}^l_t) - P_r \gamma_*(\hat{S}^r_t)$$
+$$\delta(\gamma_{*}, \hat{S}_t) = \gamma_{*}(\hat{S}_t) - P_l \gamma_{*}(\hat{S}^l_t) - P_r \gamma_{*}(\hat{S}^r_t)$$
 
 where $P_l$ and $P_r$ are the proportions of $\hat{S}^l_t$ and $\hat{S}^r_t$ in the sample $\hat{S}_t$.
 
-At the first stage of training a binary decision tree, the optimal predicate corresponding to the root node is found. For this purpose, optimal partitions are constructed for each of the features from the set $X_1, \dots, X_n$. The feature $X_{i\max}$ with the maximum value of the index $\delta(\gamma_*, \hat{S}_t)$ is selected. The subsamples $\hat{S}^l_t$ and $\hat{S}^r_t$ defined by the optimal predicate for $X_{i\max}$ are evaluated using a stopping criterion. As a stopping criterion, the simplest criterion of reaching complete homogeneity for one of the classes can be used. If any of the samples $\hat{S}^*_t$ satisfies the stopping criterion, then the corresponding tree node is declared terminal and a class label is computed for it. If the sample $\hat{S}^*_t$ does not satisfy the stopping criterion, then a new internal node is formed, for which the tree-building process continues.
+At the first stage of training a binary decision tree, the optimal predicate corresponding to the root node is found. For this purpose, optimal partitions are constructed for each of the features from the set $X_1, \dots, X_n$. The feature $X_{i\max}$ with the maximum value of the index $\delta(\gamma_{*}, \hat{S}_t)$ is selected. The subsamples $\hat{S}^l_t$ and $\hat{S}^r_t$ defined by the optimal predicate for $X_{i\max}$ are evaluated using a stopping criterion. As a stopping criterion, the simplest criterion of reaching complete homogeneity for one of the classes can be used. If any of the samples $\hat{S}^{*}_{t}$ satisfies the stopping criterion, then the corresponding tree node is declared terminal and a class label is computed for it. If the sample $\hat{S}^{*}_{t}$ does not satisfy the stopping criterion, then a new internal node is formed, for which the tree-building process continues.
 
 #### 3.5.5 Support Vector Machine SVM
 
