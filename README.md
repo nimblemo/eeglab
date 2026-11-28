@@ -1,137 +1,99 @@
-<style>
-.title-block { text-align: center; margin-bottom: 1.5em; }
-.title-block .small { font-size: 0.9em; line-height: 1.4; }
-.title-block .medium { font-size: 1.05em; margin: 0.8em 0; }
-.title-block .large { font-size: 1.1em; font-weight: 600; text-transform: uppercase; }
-.sign-off { margin: 2em 0; }
-.sign-off .label { font-weight: 600; margin-bottom: 0.4em; }
-.sign-row {
-  display: flex;
-  justify-content: space-between;
-  align-items: flex-end;
-  margin-bottom: 0.4em;
-}
-.sign-row .role { white-space: nowrap; }
-.sign-row .sign {
-  flex: 0 0 auto;
-  border-bottom: 1px solid #333;
-  min-width: 120px;
-  text-align: center;
-  padding: 0 8px;
-  font-size: 0.95em;
-}
-.sign-role { line-height: 1.3; margin-bottom: 1.1em; }
-.sign-role .role-title { font-size: 0.9em; color: #444; }
-.city-year { text-align: center; margin-top: 3em; }
-</style>
+<center>
 
-<div class="title-block">
-  <div class="small">
-    MINISTRY OF EDUCATION AND SCIENCE OF THE RUSSIAN FEDERATION<br>
-    Federal State Autonomous Educational Institution<br>
-    of Higher Education<br>
-    &laquo;National Research Lobachevsky State University<br>
-    of Nizhny Novgorod&raquo;<br>
-    Faculty of Radiophysics<br>
-    Department of Oscillation Theory and Automatic Control
-  </div>
-  <div class="medium">Field of Study &laquo;Bioinformatics&raquo;</div>
-  <div class="large">RESEARCH REPORT</div>
-  <div class="large" style="margin-top: 1em;">
-    Optimization of Motor Imagery Prediction Methods<br>
-    in a Brain-Computer Interface
-  </div>
-</div>
+**MINISTRY OF EDUCATION AND SCIENCE OF THE RUSSIAN FEDERATION**
+Federal State Autonomous Educational Institution
+of Higher Education
+&laquo;National Research Lobachevsky State University
+of Nizhny Novgorod&raquo;
+Faculty of Radiophysics
+Department of Oscillation Theory and Automatic Control
 
-<div class="sign-off">
-  <div class="label">Approved for defense:</div>
+**Field of Study &laquo;Bioinformatics&raquo;**
 
-  <div class="sign-role">
-    <div class="sign-row">
-      <span class="role">Scientific Supervisor,</span>
-      <span class="sign">Mishchenko M.A.</span>
-    </div>
-    <div class="role-title">Senior Lecturer<br>Ph.D. in Physics and Mathematics</div>
-  </div>
+**RESEARCH REPORT**
 
-  <div class="sign-role">
-    <div class="sign-row">
-      <span class="role">Scientific Consultant,</span>
-      <span class="sign">Gordleeva S.Yu.</span>
-    </div>
-    <div class="role-title">Head of the Laboratory of Mathematical<br>Modeling in Neuroscience<br>Ph.D. in Physics and Mathematics</div>
-  </div>
+**Optimization of Motor Imagery Prediction Methods**
+**in a Brain-Computer Interface**
 
-  <div class="sign-role">
-    <div class="sign-row">
-      <span class="role">Master's Student, Year 1,</span>
-      <span class="sign">Mikheev E.V.</span>
-    </div>
-  </div>
-</div>
+</center>
 
-<div class="city-year">Nizhny Novgorod<br>2017</div>
+<br>
+
+**Approved for defense:**
+
+<table width="100%">
+<tr>
+  <td style="white-space:nowrap;">Scientific Supervisor,</td>
+  <td style="border-bottom:1px solid #333; text-align:center; width:180px;">Mishchenko M.A.</td>
+</tr>
+<tr><td colspan="2" style="font-size:0.9em; color:#555;">Senior Lecturer<br>Ph.D. in Physics and Mathematics</td></tr>
+</table>
+
+<table width="100%">
+<tr>
+  <td style="white-space:nowrap;">Scientific Consultant,</td>
+  <td style="border-bottom:1px solid #333; text-align:center; width:180px;">Gordleeva S.Yu.</td>
+</tr>
+<tr><td colspan="2" style="font-size:0.9em; color:#555;">Head of the Laboratory of Mathematical Modeling in Neuroscience<br>Ph.D. in Physics and Mathematics</td></tr>
+</table>
+
+<table width="100%">
+<tr>
+  <td style="white-space:nowrap;">Master's Student, Year 1,</td>
+  <td style="border-bottom:1px solid #333; text-align:center; width:180px;">Mikheev E.V.</td>
+</tr>
+</table>
+
+<br><br>
+
+<center>**Nizhny Novgorod**  
+**2017**</center>
 
 
 ### Contents
 
-<style>
-.toc { width: 100%; font-size: 0.95em; }
-.toc-row { display: flex; align-items: baseline; line-height: 1.9; }
-.toc-row.lvl1 { margin-left: 1.5em; }
-.toc-row.lvl2 { margin-left: 3em; }
-.toc-num { white-space: nowrap; }
-.toc-title {
-  flex: 1 1 auto;
-  margin: 0 6px;
-  border-bottom: 1px dotted #999;
-  height: 1em;
-}
-.toc-page { white-space: nowrap; text-align: right; }
-</style>
-
-<div class="toc">
-<div class="toc-row"><span class="toc-num">1. Introduction</span><span class="toc-title"></span><span class="toc-page">3</span></div>
-<div class="toc-row"><span class="toc-num">2. Physiology of Electrical Activity</span><span class="toc-title"></span><span class="toc-page">3</span></div>
-<div class="toc-row lvl1"><span class="toc-num">2.1. Potential Generation</span><span class="toc-title"></span><span class="toc-page">3</span></div>
-<div class="toc-row lvl1"><span class="toc-num">2.2. Brain Rhythms</span><span class="toc-title"></span><span class="toc-page">4</span></div>
-<div class="toc-row lvl1"><span class="toc-num">2.3. Mirror Neuron System</span><span class="toc-title"></span><span class="toc-page">6</span></div>
-<div class="toc-row lvl1"><span class="toc-num">2.4. Application in BCI</span><span class="toc-title"></span><span class="toc-page">6</span></div>
-<div class="toc-row"><span class="toc-num">3. BCI Implementation Strategies</span><span class="toc-title"></span><span class="toc-page">7</span></div>
-<div class="toc-row lvl1"><span class="toc-num">3.1. Measurement Organization</span><span class="toc-title"></span><span class="toc-page">7</span></div>
-<div class="toc-row lvl1"><span class="toc-num">3.2. Data Acquisition Methods</span><span class="toc-title"></span><span class="toc-page">8</span></div>
-<div class="toc-row lvl2"><span class="toc-num">3.2.1. Asynchronous: Continuous EEG</span><span class="toc-title"></span><span class="toc-page">8</span></div>
-<div class="toc-row lvl2"><span class="toc-num">3.2.2. Synchronous: "Motor Imagery"</span><span class="toc-title"></span><span class="toc-page">9</span></div>
-<div class="toc-row lvl2"><span class="toc-num">3.2.3. Synchronous: Event-Related Potential</span><span class="toc-title"></span><span class="toc-page">9</span></div>
-<div class="toc-row lvl1"><span class="toc-num">3.3. Data Preprocessing</span><span class="toc-title"></span><span class="toc-page">10</span></div>
-<div class="toc-row lvl2"><span class="toc-num">3.3.1. Artifact Removal</span><span class="toc-title"></span><span class="toc-page">10</span></div>
-<div class="toc-row lvl1"><span class="toc-num">3.4. Information Extraction from the Signal</span><span class="toc-title"></span><span class="toc-page">13</span></div>
-<div class="toc-row lvl2"><span class="toc-num">3.4.1. ICA Independent Component Analysis</span><span class="toc-title"></span><span class="toc-page">14</span></div>
-<div class="toc-row lvl2"><span class="toc-num">3.4.2. PCA Principal Component Analysis</span><span class="toc-title"></span><span class="toc-page">14</span></div>
-<div class="toc-row lvl2"><span class="toc-num">3.4.3. CSP Common Spatial Patterns</span><span class="toc-title"></span><span class="toc-page">15</span></div>
-<div class="toc-row lvl2"><span class="toc-num">3.4.4. Covariance Matrix Comparison in Riemannian Space</span><span class="toc-title"></span><span class="toc-page">17</span></div>
-<div class="toc-row lvl1"><span class="toc-num">3.5. Classification Algorithms</span><span class="toc-title"></span><span class="toc-page">19</span></div>
-<div class="toc-row lvl2"><span class="toc-num">3.5.1. LDA Fisher's Linear Discriminant Analysis</span><span class="toc-title"></span><span class="toc-page">19</span></div>
-<div class="toc-row lvl2"><span class="toc-num">3.5.2. Naive Bayes Classifier</span><span class="toc-title"></span><span class="toc-page">20</span></div>
-<div class="toc-row lvl2"><span class="toc-num">3.5.3. k-Nearest Neighbors Method</span><span class="toc-title"></span><span class="toc-page">22</span></div>
-<div class="toc-row lvl2"><span class="toc-num">3.5.4. Decision Tree Method</span><span class="toc-title"></span><span class="toc-page">23</span></div>
-<div class="toc-row lvl2"><span class="toc-num">3.5.5. Support Vector Machine SVM</span><span class="toc-title"></span><span class="toc-page">25</span></div>
-<div class="toc-row lvl2"><span class="toc-num">3.5.6. Multilayer Perceptron</span><span class="toc-title"></span><span class="toc-page">26</span></div>
-<div class="toc-row"><span class="toc-num">4. Optimization of Asynchronous BCI Models</span><span class="toc-title"></span><span class="toc-page">27</span></div>
-<div class="toc-row lvl1"><span class="toc-num">4.1. Problem Statement</span><span class="toc-title"></span><span class="toc-page">27</span></div>
-<div class="toc-row lvl1"><span class="toc-num">4.2. Selected Experimental Interface</span><span class="toc-title"></span><span class="toc-page">27</span></div>
-<div class="toc-row lvl1"><span class="toc-num">4.3. Computational Software</span><span class="toc-title"></span><span class="toc-page">29</span></div>
-<div class="toc-row lvl1"><span class="toc-num">4.4. Optimization of Asynchronous BCI Models</span><span class="toc-title"></span><span class="toc-page">30</span></div>
-<div class="toc-row lvl2"><span class="toc-num">4.4.1. Recording of Experimental Data</span><span class="toc-title"></span><span class="toc-page">30</span></div>
-<div class="toc-row lvl2"><span class="toc-num">4.4.2. Formation of Experimental Data</span><span class="toc-title"></span><span class="toc-page">30</span></div>
-<div class="toc-row lvl2"><span class="toc-num">4.4.3. Data Preprocessing</span><span class="toc-title"></span><span class="toc-page">32</span></div>
-<div class="toc-row lvl2"><span class="toc-num">4.4.4. Selection of Decoding Strategy</span><span class="toc-title"></span><span class="toc-page">34</span></div>
-<div class="toc-row lvl2"><span class="toc-num">4.4.5. Selection of Classifiers</span><span class="toc-title"></span><span class="toc-page">35</span></div>
-<div class="toc-row lvl2"><span class="toc-num">4.4.6. Batch Analysis of Experimental Data</span><span class="toc-title"></span><span class="toc-page">35</span></div>
-<div class="toc-row lvl1"><span class="toc-num">4.5. Reproduction of the Experiment</span><span class="toc-title"></span><span class="toc-page">37</span></div>
-<div class="toc-row lvl1"><span class="toc-num">4.6. Conclusions</span><span class="toc-title"></span><span class="toc-page">38</span></div>
-<div class="toc-row lvl1"><span class="toc-num">References</span><span class="toc-title"></span><span class="toc-page">38</span></div>
-</div>
+<table width="100%">
+<tr><td nowrap>1. Introduction</td><td width="100%" style="border-bottom:1px dotted #999;"></td><td align="right">3</td></tr>
+<tr><td nowrap>2. Physiology of Electrical Activity</td><td width="100%" style="border-bottom:1px dotted #999;"></td><td align="right">3</td></tr>
+<tr><td nowrap>&nbsp;&nbsp;&nbsp;&nbsp;2.1. Potential Generation</td><td width="100%" style="border-bottom:1px dotted #999;"></td><td align="right">3</td></tr>
+<tr><td nowrap>&nbsp;&nbsp;&nbsp;&nbsp;2.2. Brain Rhythms</td><td width="100%" style="border-bottom:1px dotted #999;"></td><td align="right">4</td></tr>
+<tr><td nowrap>&nbsp;&nbsp;&nbsp;&nbsp;2.3. Mirror Neuron System</td><td width="100%" style="border-bottom:1px dotted #999;"></td><td align="right">6</td></tr>
+<tr><td nowrap>&nbsp;&nbsp;&nbsp;&nbsp;2.4. Application in BCI</td><td width="100%" style="border-bottom:1px dotted #999;"></td><td align="right">6</td></tr>
+<tr><td nowrap>3. BCI Implementation Strategies</td><td width="100%" style="border-bottom:1px dotted #999;"></td><td align="right">7</td></tr>
+<tr><td nowrap>&nbsp;&nbsp;&nbsp;&nbsp;3.1. Measurement Organization</td><td width="100%" style="border-bottom:1px dotted #999;"></td><td align="right">7</td></tr>
+<tr><td nowrap>&nbsp;&nbsp;&nbsp;&nbsp;3.2. Data Acquisition Methods</td><td width="100%" style="border-bottom:1px dotted #999;"></td><td align="right">8</td></tr>
+<tr><td nowrap>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3.2.1. Asynchronous: Continuous EEG</td><td width="100%" style="border-bottom:1px dotted #999;"></td><td align="right">8</td></tr>
+<tr><td nowrap>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3.2.2. Synchronous: "Motor Imagery"</td><td width="100%" style="border-bottom:1px dotted #999;"></td><td align="right">9</td></tr>
+<tr><td nowrap>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3.2.3. Synchronous: Event-Related Potential</td><td width="100%" style="border-bottom:1px dotted #999;"></td><td align="right">9</td></tr>
+<tr><td nowrap>&nbsp;&nbsp;&nbsp;&nbsp;3.3. Data Preprocessing</td><td width="100%" style="border-bottom:1px dotted #999;"></td><td align="right">10</td></tr>
+<tr><td nowrap>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3.3.1. Artifact Removal</td><td width="100%" style="border-bottom:1px dotted #999;"></td><td align="right">10</td></tr>
+<tr><td nowrap>&nbsp;&nbsp;&nbsp;&nbsp;3.4. Information Extraction from the Signal</td><td width="100%" style="border-bottom:1px dotted #999;"></td><td align="right">13</td></tr>
+<tr><td nowrap>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3.4.1. ICA Independent Component Analysis</td><td width="100%" style="border-bottom:1px dotted #999;"></td><td align="right">14</td></tr>
+<tr><td nowrap>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3.4.2. PCA Principal Component Analysis</td><td width="100%" style="border-bottom:1px dotted #999;"></td><td align="right">14</td></tr>
+<tr><td nowrap>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3.4.3. CSP Common Spatial Patterns</td><td width="100%" style="border-bottom:1px dotted #999;"></td><td align="right">15</td></tr>
+<tr><td nowrap>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3.4.4. Covariance Matrix Comparison in Riemannian Space</td><td width="100%" style="border-bottom:1px dotted #999;"></td><td align="right">17</td></tr>
+<tr><td nowrap>&nbsp;&nbsp;&nbsp;&nbsp;3.5. Classification Algorithms</td><td width="100%" style="border-bottom:1px dotted #999;"></td><td align="right">19</td></tr>
+<tr><td nowrap>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3.5.1. LDA Fisher's Linear Discriminant Analysis</td><td width="100%" style="border-bottom:1px dotted #999;"></td><td align="right">19</td></tr>
+<tr><td nowrap>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3.5.2. Naive Bayes Classifier</td><td width="100%" style="border-bottom:1px dotted #999;"></td><td align="right">20</td></tr>
+<tr><td nowrap>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3.5.3. k-Nearest Neighbors Method</td><td width="100%" style="border-bottom:1px dotted #999;"></td><td align="right">22</td></tr>
+<tr><td nowrap>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3.5.4. Decision Tree Method</td><td width="100%" style="border-bottom:1px dotted #999;"></td><td align="right">23</td></tr>
+<tr><td nowrap>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3.5.5. Support Vector Machine SVM</td><td width="100%" style="border-bottom:1px dotted #999;"></td><td align="right">25</td></tr>
+<tr><td nowrap>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3.5.6. Multilayer Perceptron</td><td width="100%" style="border-bottom:1px dotted #999;"></td><td align="right">26</td></tr>
+<tr><td nowrap>4. Optimization of Asynchronous BCI Models</td><td width="100%" style="border-bottom:1px dotted #999;"></td><td align="right">27</td></tr>
+<tr><td nowrap>&nbsp;&nbsp;&nbsp;&nbsp;4.1. Problem Statement</td><td width="100%" style="border-bottom:1px dotted #999;"></td><td align="right">27</td></tr>
+<tr><td nowrap>&nbsp;&nbsp;&nbsp;&nbsp;4.2. Selected Experimental Interface</td><td width="100%" style="border-bottom:1px dotted #999;"></td><td align="right">27</td></tr>
+<tr><td nowrap>&nbsp;&nbsp;&nbsp;&nbsp;4.3. Computational Software</td><td width="100%" style="border-bottom:1px dotted #999;"></td><td align="right">29</td></tr>
+<tr><td nowrap>&nbsp;&nbsp;&nbsp;&nbsp;4.4. Optimization of Asynchronous BCI Models</td><td width="100%" style="border-bottom:1px dotted #999;"></td><td align="right">30</td></tr>
+<tr><td nowrap>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;4.4.1. Recording of Experimental Data</td><td width="100%" style="border-bottom:1px dotted #999;"></td><td align="right">30</td></tr>
+<tr><td nowrap>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;4.4.2. Formation of Experimental Data</td><td width="100%" style="border-bottom:1px dotted #999;"></td><td align="right">30</td></tr>
+<tr><td nowrap>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;4.4.3. Data Preprocessing</td><td width="100%" style="border-bottom:1px dotted #999;"></td><td align="right">32</td></tr>
+<tr><td nowrap>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;4.4.4. Selection of Decoding Strategy</td><td width="100%" style="border-bottom:1px dotted #999;"></td><td align="right">34</td></tr>
+<tr><td nowrap>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;4.4.5. Selection of Classifiers</td><td width="100%" style="border-bottom:1px dotted #999;"></td><td align="right">35</td></tr>
+<tr><td nowrap>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;4.4.6. Batch Analysis of Experimental Data</td><td width="100%" style="border-bottom:1px dotted #999;"></td><td align="right">35</td></tr>
+<tr><td nowrap>&nbsp;&nbsp;&nbsp;&nbsp;4.5. Reproduction of the Experiment</td><td width="100%" style="border-bottom:1px dotted #999;"></td><td align="right">37</td></tr>
+<tr><td nowrap>&nbsp;&nbsp;&nbsp;&nbsp;4.6. Conclusions</td><td width="100%" style="border-bottom:1px dotted #999;"></td><td align="right">38</td></tr>
+<tr><td nowrap>&nbsp;&nbsp;&nbsp;&nbsp;References</td><td width="100%" style="border-bottom:1px dotted #999;"></td><td align="right">38</td></tr>
+</table>
 
 ### 1 Introduction
 Electroencephalography (EEG) is a method of electrophysiological monitoring for recording the electrical activity of the brain. This non-invasive method involves placing electrodes along the scalp (skull). EEG measures voltage fluctuations resulting from ionic current flows within the neurons of the brain. In clinical contexts, EEG refers to the recording of the brain's spontaneous electrical activity over a period of time [1] via several electrodes placed on the head. Diagnostic applications generally focus on the spectral content of EEG, i.e., the type of neural oscillations (commonly called "brain waves") that can be observed in EEG signals.
@@ -228,7 +190,7 @@ Artifacts present in the raw signal are various constant or periodic parasitic s
     Its variance is:
     $$
     \begin{aligned}
-    \operatorname{Var}[\bar{x}(t)] &= E\left[\left(\bar{x}(t) - E[\bar{x}(t)]\right)^2\right] \\
+    \mathrm{Var}[\bar{x}(t)] &= E\left[\left(\bar{x}(t) - E[\bar{x}(t)]\right)^2\right] \\
     &= \frac{1}{N^2} E\left[\left(\sum_{k=1}^{N} n(t,k)\right)^2\right] = \frac{1}{N^2} \sum_{k=1}^{N} E\left[n(t,k)^2\right] = \frac{\sigma^2}{N}
     \end{aligned}
     $$
@@ -345,9 +307,9 @@ $$P(n) = \{ P \in S(n), \; P > 0 \}$$
 
 the set of all $n \times n$ symmetric positive definite (SPD) matrices. The Riemannian distance between two SPD matrices $P_1$ and $P_2$ in $P(n)$:
 
-$$\delta_R(P_1, P_2) = \| \operatorname{Log}(P_1^{-1} P_2) \|_F = \left[ \sum_{i=1}^{n} \log^2 \lambda_i \right]^{\frac{1}{2}}$$
+$$\delta_R(P_1, P_2) = \| \mathrm{Log}(P_1^{-1} P_2) \|_F = \left[ \sum_{i=1}^{n} \log^2 \lambda_i \right]^{\frac{1}{2}}$$
 
-where $\lambda_i$ are the real strictly positive eigenvalues of $P_1^{-1} P_2$ and $\|\cdot\|_F$ is the Frobenius norm of the matrix. The operator $\operatorname{Log}(\cdot)$ is the matrix logarithm. Given that SPD matrices are diagonalizable and invertible, $\operatorname{Log}(P)$ can be computed by diagonalizing $P$: $\operatorname{Log}(P) = V \log(D) V^{-1}$ with $\log(D)$ the logarithm of each element of $D$, where $D$ and $V$ are the diagonal matrix of eigenvalues and the matrix of eigenvectors of $P$, respectively. The geometric mean in the Riemannian sense, i.e., associated with the metric defined in the equation above, of given SPD matrices $P_1, \dots, P_m$ is defined as:
+where $\lambda_i$ are the real strictly positive eigenvalues of $P_1^{-1} P_2$ and $\|\cdot\|_F$ is the Frobenius norm of the matrix. The operator $\mathrm{Log}(\cdot)$ is the matrix logarithm. Given that SPD matrices are diagonalizable and invertible, $\mathrm{Log}(P)$ can be computed by diagonalizing $P$: $\mathrm{Log}(P) = V \log(D) V^{-1}$ with $\log(D)$ the logarithm of each element of $D$, where $D$ and $V$ are the diagonal matrix of eigenvalues and the matrix of eigenvectors of $P$, respectively. The geometric mean in the Riemannian sense, i.e., associated with the metric defined in the equation above, of given SPD matrices $P_1, \dots, P_m$ is defined as:
 
 $$G(P_1, \dots, P_m) = \arg\min_{P \in P(n)} \sum_{i=1}^{m} \delta_k^2(P, P_i)$$
 
@@ -357,10 +319,10 @@ $$\gamma(t) = P_1^{1/2} \left( P_1^{-1/2} P_2 P_1^{-1/2} \right)^t P_1^{1/2}$$
 
 Just like the matrix logarithm, the power of an SPD matrix can be computed using diagonalization: $P^t = V D^t V^{-1}$.
 
-In the full Riemannian space, given a point $P \in P(n)$, for each point $P_i \in P(n)$ one can define a tangent vector $S_i \in S(n)$ such that $S_i = \dot{\gamma}(0)$, with $\gamma(t)$ the geodesic between $P$ and $P_i$. The Riemannian mapping operator $\operatorname{Log}_P : P(n) \to S(n)$ achieves the mapping $\operatorname{Log}_P(P_i) = S_i$. $T_P$, the tangent space at point $P$, is the space defined by the whole set of tangent vectors $S_i$, here $S(n)$. In this tangent space, the metric is flat and allows the use of arithmetic mean and other classical tools. The Riemannian mapping operator $\operatorname{Exp}_P(S_i) = P_i$ allows returning to the original space of SPD matrices $P(n)$ in a one-to-one mapping. Both operators play a crucial role in manipulating SPD matrices, as we shall see. Using the affine-invariant metric, we have the expressions:
+In the full Riemannian space, given a point $P \in P(n)$, for each point $P_i \in P(n)$ one can define a tangent vector $S_i \in S(n)$ such that $S_i = \dot{\gamma}(0)$, with $\gamma(t)$ the geodesic between $P$ and $P_i$. The Riemannian mapping operator $\mathrm{Log}_P : P(n) \to S(n)$ achieves the mapping $\mathrm{Log}_P(P_i) = S_i$. $T_P$, the tangent space at point $P$, is the space defined by the whole set of tangent vectors $S_i$, here $S(n)$. In this tangent space, the metric is flat and allows the use of arithmetic mean and other classical tools. The Riemannian mapping operator $\mathrm{Exp}_P(S_i) = P_i$ allows returning to the original space of SPD matrices $P(n)$ in a one-to-one mapping. Both operators play a crucial role in manipulating SPD matrices, as we shall see. Using the affine-invariant metric, we have the expressions:
 
-$$\operatorname{Exp}_P(S_i) = P^{1/2} \operatorname{Exp}\left( P^{-1/2} S_i P^{-1/2} \right) P^{1/2}$$
-$$\operatorname{Log}_P(P_i) = P^{1/2} \operatorname{Log}\left( P^{-1/2} P_i P^{-1/2} \right) P^{1/2}$$
+$$\mathrm{Exp}_P(S_i) = P^{1/2} \mathrm{Exp}\left( P^{-1/2} S_i P^{-1/2} \right) P^{1/2}$$
+$$\mathrm{Log}_P(P_i) = P^{1/2} \mathrm{Log}\left( P^{-1/2} P_i P^{-1/2} \right) P^{1/2}$$
 
 <img style="height:200px; float:right" src="./img/10.png"/>
 
@@ -497,7 +459,7 @@ Vectors lying closest to the separating hyperplane are called support vectors. I
 Let a training sample be given:
 $$(x_1, y_1), \dots, (x_n, y_n), \quad x \in \mathbb{R}^n, \; y \in \{-1, 1\}$$
 
-The support vector method builds the classification function $F$ in the form $F(x) = \operatorname{sign}(\langle w, x \rangle + b)$,
+The support vector method builds the classification function $F$ in the form $F(x) = \mathrm{sign}(\langle w, x \rangle + b)$,
 where $\langle \cdot, \cdot \rangle$ is the dot product, $w$ is the normal vector to the separating hyperplane, and $b$ is an auxiliary parameter. Those objects for which $F(x) = 1$ fall into one class, and objects with $F(x) = -1$ into the other. The choice of exactly such a function is not accidental: any hyperplane can be specified in the form $\langle w, x \rangle + b = 0$ for some $w$ and $b$.
 
 Further, we want to choose $w$ and $b$ so that they maximize the distance to each class. One can calculate that this distance equals $\frac{1}{\|w\|}$. The problem of maximizing $\frac{1}{\|w\|}$ is equivalent to the problem of minimizing $\|w\|^2$. Let us write all this as an optimization problem:
